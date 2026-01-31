@@ -1,0 +1,31 @@
+.page {
+    min-height: 100vh;
+    background-color: #000;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+        transform: translateY(-4px);
+        border-color: rgba(255, 107, 53, 0.5);
+        box-shadow: 0 20px 40px rgba(255, 107, 53, 0.15);
+    }
+}
+
+.cardPreview {
+    height: 180px;
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.previewText {
+    font-size: 48px;
+}

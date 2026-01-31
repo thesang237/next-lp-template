@@ -1,0 +1,38 @@
+.page {
+    min-height: 100vh;
+    background: black;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #a1a1aa;
+    font-size: 12px;
+    transition: color 0.2s ease;
+
+    &:hover {
+        color: #8b5cf6;
+    }
+}
+
+.canvasWrapper {
+    flex: 1;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.canvas {
+    height: calc(100vh - 33px) !important;
+    width: auto !important;
+    aspect-ratio: 9 / 16 !important;
+    background-color: #111;
+}

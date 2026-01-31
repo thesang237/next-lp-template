@@ -1,0 +1,12 @@
+:root {
+  --easeOutQuart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --easeInOutQuart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --hover-transition-duration: 0.2s;
+  --active-transition-duration: 0.4s;
+
+  --z-index-tooltip: 100;
+  --z-index-shell: 1000;
+  --z-index-modal: 10000;
+  --z-index-loader: 100000;
+}
